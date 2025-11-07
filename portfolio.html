@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koleti Vamshi Krishna | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f8fafc;
+      color: #111;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #2563eb;
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: #1e3a8a;
+      padding: 0.7rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #a5b4fc;
+    }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #1e3a8a;
+      border-bottom: 3px solid #2563eb;
+      display: inline-block;
+      margin-bottom: 1rem;
+    }
+
+    .skills-grid, .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 1.2rem;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    a.btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: #2563eb;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    a.btn:hover {
+      background: #1e3a8a;
+    }
+
+    footer {
+      background: #1e293b;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.8rem; }
+      nav a { display: block; margin: 10px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Koleti Vamshi Krishna</h1>
+    <p>Full-Stack Developer | AIML Student | Backend & ML Enthusiast</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#internship">Internship</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>👨‍💻 About Me</h2>
+    <p>
+      I am a passionate and dedicated <b>B.Tech AIML student</b> at 
+      <b>CMR Institute of Technology, Hyderabad</b>. I have hands-on experience 
+      in <b>backend development</b>, <b>machine learning</b>, and <b>modern web technologies</b>.
+      I love building scalable, high-performance applications that merge 
+      smart AI features with elegant design.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>🧠 Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="card">
+        <b>Languages:</b> Python, Java, JavaScript, TypeScript, C
+      </div>
+      <div class="card">
+        <b>Frameworks:</b> React.js, Next.js, Tailwind CSS, Framer Motion
+      </div>
+      <div class="card">
+        <b>Backend & DB:</b> Node.js, Drizzle ORM, PostgreSQL (Neon), Supabase
+      </div>
+      <div class="card">
+        <b>Tools:</b> Git, VS Code, Eclipse
+      </div>
+      <div class="card">
+        <b>Concepts:</b> API Design, Authentication, Model Evaluation
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>🚀 Projects</h2>
+    <div class="projects-grid">
+      <div class="card">
+        <h3>Nexus – AI Note-Making App</h3>
+        <p>
+          Developed a high-performance note-taking app with AI-generated visual thumbnails and secure multi-user access.
+          Used <b>Node.js</b>, <b>TypeScript</b>, <b>Drizzle ORM</b>, and <b>PostgreSQL (Neon)</b>.
+        </p>
+        <a href="https://mars-lilac.vercel.app/" target="_blank" class="btn">Live Demo</a>
+      </div>
+
+      <div class="card">
+        <h3>Unfold UI Clone</h3>
+        <p>
+          A responsive clone of Unfold’s homepage built with <b>React.js</b> and <b>Tailwind CSS</b>,
+          featuring modern animations with <b>Framer Motion</b>.
+        </p>
+        <a href="https://unfold-dvye.vercel.app/" target="_blank" class="btn">Live Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="internship">
+    <h2>🤖 Internship</h2>
+    <div class="card">
+      <h3>Python with Machine Learning – Edugene Technologies (Jun 2024 – Aug 2024)</h3>
+      <p>
+        - Developed and implemented machine learning models using Python.<br>
+        - Applied data preprocessing, feature selection, and model evaluation on real datasets.<br>
+        - Collaborated in a team environment to improve model performance and insights.<br>
+        - Strengthened technical and analytical skills through real-world exposure.
+      </p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>🎓 Education</h2>
+    <div class="card">
+      <p>
+        <b>CMR Institute of Technology, Telangana</b><br>
+        B.Tech in Artificial Intelligence and Machine Learning (AIML)<br>
+        <b>Nov 2022 – Present | Aggregate: 71.5%</b>
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>📞 Contact</h2>
+    <p>Email: <a href="mailto:koletivamshikrishna@gmail.com">koletivamshikrishna@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/vamshi-krishna-koleti" target="_blank">linkedin.com/in/vamshi-krishna-koleti</a></p>
+    <p>GitHub: <a href="https://github.com/KoletiVamshiKrishna" target="_blank">github.com/KoletiVamshiKrishna</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Koleti Vamshi Krishna | Built with ❤️ using HTML, CSS & JS</p>
+  </footer>
+
+  <script>
+    // Smooth scrolling for nav links
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        document.querySelector(link.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
